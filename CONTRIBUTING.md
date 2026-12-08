@@ -10,7 +10,7 @@ Corrections and additions are welcome.
 
 ## Corrections
 
-Programmes get renamed, merged, and capped; fees and deadlines change every year. If something here is out of date, open an issue or PR — the link checker runs weekly, but only official pages are authoritative for deadlines and fees.
+Programmes get renamed, merged, and capped; fees and deadlines change every year. If something here is out of date, open an issue or PR; the link checker runs weekly, but only official pages are authoritative for deadlines and fees.
 
 ## Style
 
